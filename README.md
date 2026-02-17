@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinanceIQ — Full-Stack Financial Dashboard
 
 A full-stack financial dashboard with mock data, built with **Node.js/Express** (backend) and **React + Tailwind CSS + Chart.js** (frontend).
@@ -61,3 +62,6 @@ Open your browser at **http://localhost:3000**
 - **40 transactions** spanning October 2024 – January 2025
 - **6 categories**: Food, Transport, Rent, Entertainment, Shopping, Health
 - No real API keys or credentials needed
+=======
+# personal_finance_dashboard
+>>>>>>> 690c6613c2bed311961ab9a31fe1c912352370ec
